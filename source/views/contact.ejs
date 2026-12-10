@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,42 +13,46 @@
 <body>
     <%- include('partials/navigation')%>
 
-    <div class="vh-100 d-flex justify-content-center align-items-center my-10">
-        <div class="car">
-            <div class="car-header">
+    <div class="min-vh-100 d-flex justify-content-center align-items-center py-5">
+        <div class="card">
+            <div class="card-header">
                 <h3>Contact Me</h3>
             </div>
-            <div class="car-body text-start">
+            <div class="card-body text-start">
                 <form action="https://formsubmit.co/jemima.lopez111@gmail.com" method="POST">
 
-                    <div class="form-goup">
-                        <label for="text">Name</label>
-                        <input type="text" name="Name" placeholder="Name" class="form-control" autofocus>
-                    </div>
+                <div class="form-group mb-3">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="Name" placeholder="Your name" class="form-control" required autofocus>
+                </div>
 
-                    <div class="form-goup">
-                        <label for="number">Phone number</label>
-                        <input type="number" name="Number" placeholder="Phone number" class="form-control"  requeried>
-                    </div>
+                <div class="form-group mb-3">
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="Phone"
+                        placeholder="+502 0000 0000"
+                        class="form-control"
+                        pattern="\+?[0-9\s\-]{8,20}"
+                        title="Enter a phone number, for example +502 1234 5678 or +1 555 123 4567">
+                </div>
+                <div class="form-group mb-3">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="Email" placeholder="you@example.com" class="form-control" required>
+                </div>
 
-                    <div class="form-goup">
-                        <label for="email">Email</label>
-                        <input type="email" name="Email" placeholder="Email" class="form-control" requeried>
-                    </div>
-                    
-                    <div class="form-goup b-3">
-                        <label for="message">Message</label>
-                        <textarea name="Message" rows="5" class="form-control" placeholder="Write a Message"></textarea>
-                    </div>
-                    
-                    <button class="btn btn-primary btn-block t-3">
-                        Send
-                    </button>
-                    
-                    <input type="hidden" name="_next" value="https://project-portfolio-production.up.railway.app/contact">
-                    <input type="hidden" name="_captcha" value="false">
+                <div class="form-group mb-3">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="Message" rows="5" class="form-control" placeholder="Write a message" required minlength="10"></textarea>
+                </div>
+
+                <input type="hidden" name="_subject" value="Nuevo mensaje desde mi portafolio">
+                <input type="hidden" name="_template" value="table">
+                <input type="text" name="_honey" style="display:none">
+
+                <div class="d-grid mt-3">
+                    <button type="submit" class="btn btn-primary">Send</button>
+                </div>
                 </form>
-            </div>
+            </div> 
         </div>
     </div>
     <%- include('partials/footer')%>

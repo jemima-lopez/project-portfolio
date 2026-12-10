@@ -1,7 +1,13 @@
+
+
+body, h1, h2, h3 {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
 h1 {
-    font-family: 'Playfair Display';
     margin-top: 50px;
 }
+
 .display{
     position: relative;
     font-size: 3em;
@@ -32,7 +38,6 @@ body {
 }
 body p {
     font-size: 30px;
-    font-family: 'Playfair Display';
     text-align: center;
     margin-left: 20px;
     margin-right: 20px;
@@ -40,7 +45,7 @@ body p {
     margin-bottom: 150px;
 }
 
-.car {
+.card {
     background-color: rgba(255, 255, 255, 0.1);
     width: 63%;
     padding: 10px;
@@ -50,7 +55,7 @@ body p {
     box-shadow: 0 10px 20px 5px rgba(0,0,0,0.02);
 }
 
-.car-header{
+.card-header{
     margin: 10px;
 }
 
@@ -71,9 +76,9 @@ label{
 /*footer*/
 
 h3 {
-    font-family: 'Playfair Display';
     margin-top: 25px;
 }
+
 .wrapper{
     display: flex;
     justify-content: center;
@@ -145,10 +150,8 @@ h3 {
 /*about*/
 
 h2 {
-
     margin-bottom: 50px;
     text-align: center;
-    font-family: 'Playfair Display';
 }
 
 .icons {
