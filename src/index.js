@@ -14,7 +14,7 @@ app.set('views', join(__dirname, 'views'))
 app.set('view engine', 'ejs')
 app.use(indexRoute)
 
-app.use(express.static(join(__dirname,'public')))
+app.use(express.static(join(__dirname, '..', 'public')))
 
 app.listen(process.env.PORT || 3000)
 console.log('Server is listening on port', process.env.PORT || 3000);
