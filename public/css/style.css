@@ -28,7 +28,9 @@ h1 {
 }
 
 body {
-    background-image: url(/image/doss.jpg);
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url('/image/tech.jpg');
     background-size: cover;
     background-position: center;
     color:aliceblue;
@@ -36,6 +38,7 @@ body {
     min-height: 100vh;
     grid-template-rows: auto 1fr auto;
 }
+
 body p {
     font-size: 30px;
     text-align: center;
@@ -141,10 +144,6 @@ h3 {
     text-shadow: 0 0 15px #00aced;
     transition: all 0.5s ease;
 } 
-
-.footer{
-    background: rgba(255, 255, 255, 0.1);
-}
 
 
 /*about*/
@@ -272,4 +271,12 @@ h2 {
 
 .img5 img:hover {
     transform: scale(1.1);
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.01);
+    backdrop-filter: blur(11px);
+    border: solid 1px rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 20px 5px rgba(0,0,0,0.02);
+
 }
