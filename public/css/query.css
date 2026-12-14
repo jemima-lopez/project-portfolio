@@ -1,0 +1,126 @@
+
+
+@media (max-width: 576px) {
+
+    body {
+        width: 100%;
+        margin: none;
+        padding: none;
+    }
+
+    .container-3 {
+        width: 100%;
+        margin-bottom: 0;
+        text-align: left;
+    }
+
+    .container-3 h1 {
+        font-size: 30px;
+        text-align: center;
+        margin: 10px 0px 20px;
+        font-weight: 400;
+    }
+
+    .none h3 {
+        max-width: 25ch;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        align-items: center;
+    }
+
+    
+    .container-3 h2 {
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+        padding: 0;
+        font-weight: 350;
+        text-align: center;
+    }
+ 
+     .container-3 h3 {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        font-weight: 400;
+        text-align: center;
+    }
+
+    .none {
+        width: auto;
+        height: auto;
+        margin-left: 0;
+        padding: 0;
+        align-items: center;
+    }
+
+    header.container {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .display {
+        line-height: 1.2;
+        font-size: 28px;    
+        letter-spacing: 0.05em;
+    }
+
+    .text p {
+        font-size: 25px;
+        text-align: center;
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-top: 10px;
+        margin-bottom: 100px;
+    }
+
+    .about-me {
+        width: 100%;
+        text-align: center;
+        margin: 5px;
+        padding: 5px;
+    }
+
+    .about p {
+        font-size: 20px;
+        text-align: center;
+        font-weight: 400;
+        max-width: 35ch;
+    }
+
+    .text-center {
+        text-align: center;
+        font-weight: 350;
+        font-size: 22px;
+    }
+
+    .card {
+        width: 90%;
+        padding: 10px;
+        backdrop-filter: blur(20px); 
+        border-radius: 5px;   
+    }
+
+    .img4 a,  .img5 a{
+       padding: 0 20px !important;
+    }
+
+    .imgAll{
+        flex-direction: column;
+        margin: 10px 5px 20px 5px;
+    }
+
+    .certificate {
+        width: 300px;
+        height: 300px;
+    }
+
+    .icons{
+        flex-direction: column;
+    }
+
+}
