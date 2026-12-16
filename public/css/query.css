@@ -123,4 +123,33 @@
         flex-direction: column;
     }
 
+    .glass h3 {
+        font-size: 15px;
+        font-weight: 300;
+        margin: 0px;
+    }
+
+    .glass small {
+        font-size: 10px;
+        font-weight: 300;
+    }
+
+    .wrapper {
+        height: 50%;
+    }
+
+    .wrapper ul  {
+        align-items: center;
+    }
+
+    .wrapper ul li {
+        width: auto;
+        height: auto;
+        margin: 8px 10px;
+}
+
+    .wrapper ul li .fa {
+        font-size: 30px;
+}
+
 }

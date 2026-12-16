@@ -68,25 +68,28 @@ label{
 /*footer*/
 
 h3 {
-    margin-top: 25px;
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: 350;
 }
 
 .wrapper{
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-bottom: 1px;
 }
 
 .wrapper ul {
     list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .wrapper ul li {
-    width: 50px;
-    height: 50px;
-    line-height: 50px;
-    margin: 8px 8px;
-    text-align: center;
+    width: 15%;
+    height: 15%;
+    margin: 12px 12px;
     cursor: pointer;
     float: left;
     transition: all 0.5s ease;
@@ -99,8 +102,7 @@ h3 {
 }
 
 .wrapper ul li:hover.whatsapp {
-    border: 5px solid #4dc247;
-    box-shadow: 0 0 15px #4dc247;
+    
     transition: all 0.5s ease;
 }
 
@@ -111,8 +113,7 @@ h3 {
 } 
 
 .wrapper ul li:hover.linkedin {
-    border: 5px solid #153e96;
-    box-shadow: 0 0 15px #153e96;
+
     transition: all 0.5s ease;
 }
 
@@ -123,8 +124,6 @@ h3 {
 } 
 
 .wrapper ul li:hover.github {
-    border: 5px solid #00aced;
-    box-shadow: 0 0 15px #00aced;
     transition: all 0.5s ease;
 }
 
@@ -335,3 +334,5 @@ h2 {
         text-align: center;
         margin-bottom: 20px;
     }
+
+ 
