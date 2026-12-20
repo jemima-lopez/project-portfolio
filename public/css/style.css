@@ -180,6 +180,7 @@ h2 {
 #react:hover{
     color: #fff;
     transform: translateY(-5px);
+    item-align: center;
 }
 
 #java:hover{
@@ -210,7 +211,8 @@ h2 {
 .imgAll {
     display: flex;
     justify-content: center;
-    margin: 50px;
+    margin: 0px 10px 30px 10px;
+    gap: 20px;
 }
 
 .img7 {

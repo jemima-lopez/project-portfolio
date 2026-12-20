@@ -81,8 +81,7 @@
     .about-me {
         width: 100%;
         text-align: center;
-        margin: 5px;
-        padding: 5px;
+        padding: 15px;
     }
 
     .about p {
@@ -115,8 +114,8 @@
     }
 
     .certificate {
-        width: 300px;
-        height: 300px;
+        width: 350px;
+        height: 250px;
     }
 
     .icons{
