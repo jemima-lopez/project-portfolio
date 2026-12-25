@@ -298,6 +298,10 @@ h2 {
         transition: all 500ms;
     }
 
+    .button {
+        background-color: rgba(54, 106, 212, 0.1);
+    }
+
     .img5 img:hover {
         transform: scale(1.1);
     }

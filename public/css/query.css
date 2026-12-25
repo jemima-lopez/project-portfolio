@@ -108,7 +108,7 @@
         border-radius: 5px;   
     }
 
-    .img4 a,  .img5 a{
+    .img4,  .img5{
        padding: 0 20px !important;
     }
 
@@ -168,6 +168,11 @@
     .none p {
         text-align: left;
         font-size: 18px;
+    }
+
+    .about p {
+        font-size: 18px;
+        text-align: left;
     }
  
 }
