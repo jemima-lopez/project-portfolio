@@ -5,26 +5,30 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><%= title%></title>
+    <meta property="og:title" content="Jemima Lopez / Frontend Developer"/>
+    <meta property="og:description" content="Jemima Lopez, Junior frontend developer portfolio: projects, skills and contact." />
+    <meta property="og:image" content="https://jemima-lopez-portfolio.vercel.app/image/img9.png" />
+    <meta property="og:url" content="https://jemima-lopez-portfolio.vercel.app" />
+    <meta property="og:type" content="website" />
     <%- include('partials/head')%>
 </head>
-<body>
-    <%- include('partials/navigation')%>
-    <header  class="container vh-50 d-flex justify-content-center align-items-center my-10">
+    <body>
+        <%- include('partials/navigation')%>
+        <header  class="container vh-50 d-flex justify-content-center align-items-center my-10">
 
-        <div class="d-flex flex-column justify-content-center align-items-center my-10">
+            <div class="d-flex flex-column justify-content-center align-items-center my-10">
 
-            <img src="/image/foto.jpg" alt="" class="w-25">
-            <h1 class="display my-5 text-uppercase fw-Playfair">Hi I'm Jemima Lopez</h1>
+                <img src="/image/foto.jpg" alt="Jemima Lopez" class="w-25">
+                <h1 class="display my-5 text-uppercase fw-Playfair">Hi I'm Jemima Lopez</h1>
 
+            </div>
+            
+        </header>
+        <div class="text">
+            <p>
+                I'm a junior developer, I love solving problems with code and creating new things with technology.
+            </p>
         </div>
-        
-    </header>
-    <div class="text">
-        <p>
-            I'm a junior developer, I love solving problems with code and creating new things with technology.
-        </p>
-    </div>
-    
-</body>
-    <%- include('partials/footer')%>
+        <%- include('partials/footer')%>
+    </body> 
 </html>
